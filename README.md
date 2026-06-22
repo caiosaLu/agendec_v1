@@ -55,16 +55,6 @@ Agendec/
 
 ---
 
-## 📸 Como adicionar as imagens
-
-1. Crie uma pasta chamada `assets` no projeto
-2. Tire prints das telas do sistema
-3. Salve como:
-
-   * `login.png`
-   * `agenda.png`
-
----
 
 ## ▶️ Como executar o projeto
 
